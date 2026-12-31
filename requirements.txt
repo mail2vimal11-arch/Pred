@@ -13,7 +13,7 @@ requests==2.31.0
 httpx==0.26.0
 
 # Serialization
-marshmallow==3.20.2
+marshmallow==3.26.2
 marshmallow-oneofschema==3.1.0
 
 # Cryptography
