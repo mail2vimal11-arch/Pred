@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="http://schemas.android.com/tools">
+    <string name="notification_channel_name">Predator Service</string>
+    <string name="notification_channel_desc">Keep Predator running in background</string>
+    <string name="notification_channel_data">Data Sync</string>
+    <string name="notification_channel_data_desc">Sync data to C2 server</string>
+    <string name="notification_channel_location">Location</string>
+    <string name="notification_channel_location_desc">GPS Tracking</string>
+    <string name="notification_channel_audio">Audio</string>
+    <string name="notification_channel_audio_desc">Audio Recording</string>
+    <string name="notification_channel_foreground">Foreground</string>
+    <string name="notification_channel_foreground_desc">Keep Predator alive</string>
+</resources>

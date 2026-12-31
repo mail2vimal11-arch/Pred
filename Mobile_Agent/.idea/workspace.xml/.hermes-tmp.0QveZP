@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLogFilters">
+    <option name="filterActive" value="true" />
+  </component>
+  <component name="DesignIdeEnabled">
+    <option name="enabled" value="true" />
+  </component>
+  <component name="KotlinCompilerArguments">
+    <option name="arguments" value="-Xopt-in=androidx.compose.foundation.layout.Ambient" />
+  </component>
+  <component name="ProjectRootManager">
+    <option name="projectj" value="true" />
+    <option name="projectk" value="true" />
+  </component>
+  <component name="SdkComponent">
+    <option name="androidSdkPath" value="C:\Users\Administrator\.android\avd\Medium_Phone_API_37.0.ini" />
+  </component>
+  <component name="VcsManager">
+    <option name="enabled" value="true" />
+  </component>
+</project>
