@@ -9,7 +9,7 @@ uvicorn[standard]==0.27.0
 sqlalchemy==1.4.51
 
 # HTTP Client
-requests==2.31.0
+requests==2.33.0
 httpx==0.26.0
 
 # Serialization
