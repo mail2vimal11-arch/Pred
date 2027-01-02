@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data (DB, keys, e2e artifacts)
+data/*
+!data/.gitkeep
+
+# Android / Gradle
+local.properties
+.gradle/
+build/
+*.apk
+*.ap_
+*.aab
+.idea/
+*.iml
+captures/
+.cxx/
+
+# OS
+Thumbs.db
+.DS_Store

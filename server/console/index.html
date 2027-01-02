@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rudra // Operator Console</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">RUDRA <span class="sub">operator console</span></div>
+  <div class="hdr-right">
+    <span id="health" class="pill">…</span>
+    <span id="stream" class="pill">stream: …</span>
+  </div>
+</header>
+
+<section id="auth" class="panel">
+  <h2>Operator key</h2>
+  <div class="row">
+    <input id="key" type="password" placeholder="X-Rudra-Key" autocomplete="off">
+    <button id="connect">Connect</button>
+  </div>
+  <p class="hint">Key is stored in this browser (localStorage) and sent as the
+  <code>X-Rudra-Key</code> header on every API call.</p>
+</section>
+
+<main id="dash" hidden>
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Agents</h2>
+      <div class="row">
+        <button id="new-agent">Provision agent</button>
+        <button id="new-link">Create stager link</button>
+        <button id="refresh-agents">Refresh</button>
+      </div>
+    </div>
+    <table id="agents">
+      <thead><tr>
+        <th>id</th><th>label</th><th>platform</th><th>status</th>
+        <th>device</th><th>last seen</th><th></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    <div id="stager-box" hidden>
+      <h3>Stager</h3>
+      <div class="row">
+        <input id="stager-url" readonly>
+        <button id="copy-link">Copy</button>
+        <button id="dismiss-link" class="ghost">Dismiss</button>
+      </div>
+      <p class="hint">Hand this URL to the target machine. The stager fetches the
+      agent identity and dials the C2 channel (one click, consented delivery).</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Dispatch task</h2>
+    <div class="row">
+      <select id="d-agent"></select>
+      <select id="d-module"></select>
+      <button id="dispatch">Dispatch</button>
+    </div>
+    <label class="hint">params (JSON)</label>
+    <textarea id="d-params" rows="3" spellcheck="false">{}</textarea>
+    <p id="d-desc" class="hint"></p>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Tasks</h2>
+      <button id="refresh-tasks">Refresh</button>
+    </div>
+    <table id="tasks">
+      <thead><tr>
+        <th>task</th><th>agent</th><th>module</th><th>status</th>
+        <th>result</th><th>created</th><th>artifact</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>Events</h2>
+    <ul id="events"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
